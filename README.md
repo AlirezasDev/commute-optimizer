@@ -378,7 +378,6 @@ Suppose a road network has $|V|$ nodes, an average node out-degree of $b$, an av
 * Formulate a theoretical upper bound for the total number of complete states $|\mathcal{X}|$.
 * Based on your estimate, explain why exhaustive brute-force search is intractable on large road networks, justifying the use of local search heuristics.
 
-## License & Contact
+## Contact
 
-- **License:** See repository `LICENSE` file (if present); otherwise all rights reserved for educational/portfolio viewing.
 - **Author:** [Alireza Sepehri](https://github.com/AlirezasDev) · [LinkedIn](https://www.linkedin.com/in/alsep/) · [alsep.ir](https://alsep.ir)
