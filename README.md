@@ -1,5 +1,9 @@
 # Commute Optimizer: Urban Route & Departure Scheduling via Local Search
 
+[![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-blue.svg)](https://www.python.org/) [![Fork](https://img.shields.io/badge/Forked%20From-AliMozdian%2Fcommute--optimizer-lightgrey.svg)](https://github.com/AliMozdian/commute-optimizer)
+
+> *Forked from [`AliMozdian/commute-optimizer`](https://github.com/AliMozdian/commute-optimizer) with completed local-search implementations, benchmarks (`benchmark_results.csv`), and analytical reports (`IMPLEMENTATION_REPORT.md`, `OUTPUT_ANALYSIS_REPORT.md`).*
+
 An extensible benchmarking environment and practical assignment for solving dynamic urban commute problems using Classical Artificial Intelligence and Local Search heuristics.
 
 ---
@@ -373,3 +377,8 @@ Consider two parent solutions $x_1 = (P_1, t_1)$ and $x_2 = (P_2, t_2)$ that tra
 Suppose a road network has $|V|$ nodes, an average node out-degree of $b$, an average origin-to-destination path length of $L$ hops, and a departure time window containing $N_t$ discrete intervals.
 * Formulate a theoretical upper bound for the total number of complete states $|\mathcal{X}|$.
 * Based on your estimate, explain why exhaustive brute-force search is intractable on large road networks, justifying the use of local search heuristics.
+
+## License & Contact
+
+- **License:** See repository `LICENSE` file (if present); otherwise all rights reserved for educational/portfolio viewing.
+- **Author:** [Alireza Sepehri](https://github.com/AlirezasDev) · [LinkedIn](https://www.linkedin.com/in/alsep/) · [alsep.ir](https://alsep.ir)
